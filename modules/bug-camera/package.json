@@ -1,0 +1,7 @@
+{
+  "name": "bug-camera",
+  "version": "0.1.0",
+  "description": "Custom CameraX + OpenGL ES live filter module for Bug Vision",
+  "main": "index.ts",
+  "types": "index.ts"
+}
